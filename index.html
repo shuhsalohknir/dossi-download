@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Baixar Dossiê Bíblico</title>
+  <meta name="description" content="Aplicativo de investigação bíblica: Neemias, hebraico, oração, cartas e comunidade.">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      min-height: 100vh;
+      background: #0c0a09 url('images/fundo.png') no-repeat center center fixed;
+      background-size: cover;
+      color: #fef3c7;
+      padding: 28px 16px 40px;
+    }
+    .wrap { max-width: 420px; margin: 0 auto; }
+    .logo { text-align: center; margin-bottom: 22px; }
+    .logo .selo {
+      font-size: 46px;
+      filter: drop-shadow(0 8px 18px rgba(245,158,11,0.35));
+    }
+    .logo h1 {
+      margin-top: 8px; color: #f59e0b; font-size: 26px; letter-spacing: 1px;
+    }
+    .logo p {
+      color: #a8a29e; font-size: 13px; letter-spacing: 2px;
+      text-transform: uppercase; margin-top: 4px;
+    }
+    .card {
+      background: rgba(28,25,23,0.94);
+      border: 1px solid #44403c;
+      border-radius: 16px;
+      padding: 22px 18px;
+      margin-bottom: 14px;
+    }
+    .versao {
+      text-align: center; color: #fbbf24;
+      font-size: 14px; font-weight: 700; margin-bottom: 8px;
+    }
+    .card p {
+      color: #d6d3d1; font-size: 14px; line-height: 1.55; text-align: center;
+    }
+    .card h2 {
+      color: #fbbf24; font-size: 15px; margin-bottom: 10px; text-align: left;
+    }
+    .texto-esq {
+      text-align: left !important; color: #e7e5e4 !important;
+    }
+    .lista-app {
+      list-style: none; padding: 0; margin-top: 8px;
+    }
+    .lista-app li {
+      color: #e7e5e4; font-size: 14px; line-height: 1.5;
+      padding: 8px 0 8px 28px; position: relative; border-bottom: 1px solid #292524;
+    }
+    .lista-app li:last-child { border-bottom: none; }
+    .lista-app li::before {
+      content: "✦"; position: absolute; left: 0; color: #f59e0b;
+    }
+    .btn {
+      display: block; width: 100%; margin-top: 16px; padding: 16px;
+      border: none; border-radius: 12px;
+      background: linear-gradient(to right, #f59e0b, #b45309);
+      color: #1c1917; font-size: 16px; font-weight: 800;
+      text-align: center; text-decoration: none;
+    }
+    .btn-sec {
+      background: transparent; border: 1px solid #f59e0b;
+      color: #f59e0b; margin-top: 10px;
+    }
+    ol { padding-left: 18px; color: #e7e5e4; font-size: 14px; line-height: 1.7; }
+    li { margin-bottom: 8px; }
+    .aviso { font-size: 12px; color: #a8a29e; text-align: center; margin-top: 12px; }
+    footer {
+      text-align: center; color: #78716c; font-size: 12px;
+      margin-top: 18px; line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="logo">
+      <div class="selo">📜</div>
+      <h1>Dossiê Bíblico</h1>
+      <p>Investigação ativa</p>
+    </div>
+
+    <div class="card">
+      <h2>A iniciativa</h2>
+      <p class="texto-esq">
+        O Dossiê Bíblico nasceu para tirar o estudo do modo “quiz genérico”.
+        Cada pista pede leitura atenta do texto. Cada palavra em hebraico
+        carrega sentido. A oração diária não é um contador vazio: é perseverança.
+      </p>
+      <p class="texto-esq" style="margin-top:10px;">
+        A proposta é formar leitores que voltam à Bíblia, aprendem o Nome,
+        guardam o Shabat e caminham juntos
+
+A maior parte esta offline voce não precisa de internet para investigar e aprender
+        Online voce encontra o Ranking, feed e avisos: veja quem esta investigando particie da comuniade e fique atento aos Avisos.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>O que tem no app</h2>
+      <ul class="lista-app">
+        <li>investigação biblica, com pistas, erros e prova final</li>
+        <li>Oração diária, perseverança e pontos</li>
+        <li>Hebraico bíblico: ligar palavra ao significado</li>
+        <li>Deck de cartas e coleção</li>
+        <li>Roleta de bênçãos</li>
+        <li>Feed, ranking e avisos da investigação</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Como instalar</h2>
+      <ol>
+        <li>Toque em <strong>Baixar APK</strong>.</li>
+        <li>Abre o arquivo baixado.</li>
+        <li>Se o Android bloquear, permita instalar deste navegador em Configurações → Segurança.</li>
+
+<h2>Não se espante se isso acontecer, ainda não estamos na playstore.</h2>
+        <li>Confirme a instalação e abra o Dossiê Bíblico.</li>
+        <li>Crie a conta com e-mail e senha. seu progresso fica no servidor.</li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <div class="versao" id="versaoBox">Versão mais recente</div>
+      <p>Baixe o aplicativo para Android e entre com sua conta da investigação.</p>
+      <a class="btn" id="btnApk" href="#">Baixar APK</a>
+      <a class="btn btn-sec" href="https://www.instagram.com/brincadeira_e_coisaseriaa">Instagram</a>
+      <p class="aviso">Arquivo Android (.apk) · instalação direta</p>
+    </div>
+
+    <footer>
+      Criado por P.S ALMEIDA<br>
+      Shaliach · Shomer Zeker
+    </footer>
+  </div>
+  <script>
+    const VERSION_URL = 'https://shuhsalohknir.github.io/dossie-biblico-update/version.json';
+    const APK_FALLBACK = 'https://github.com/shuhsalohknir/dossie-biblico-update/releases/download/V1.5.5/dossiev1.5.5.apk';
+    async function carregar() {
+      const btn = document.getElementById('btnApk');
+      const box = document.getElementById('versaoBox');
+      try {
+        const data = await fetch(VERSION_URL + '?t=' + Date.now()).then(function(r) { return r.json(); });
+        if (data.version) box.innerText = 'Versão ' + data.version;
+        btn.href = data.apkUrl || APK_FALLBACK;
+      } catch (e) {
+        btn.href = APK_FALLBACK;
+      }
+    }
+    carregar();
+  </script>
+</body>
+</html>
